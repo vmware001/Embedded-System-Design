@@ -1,0 +1,9 @@
+{
+  "buildMode": "cmake",
+  "cmakeTarget": "01GPIO",
+  "flashConfig": {
+    "interface": "uart",
+    "port": "COM5",
+    "baudrate": 115200
+  }
+}

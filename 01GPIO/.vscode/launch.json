@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Build",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "cube-cmake",
+            "args": ["--build", "${workspaceFolder}/build"],
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen"
+        },
+        {
+            "name": "Flash",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "cube",
+            "args": [
+                "programmer",
+                "-c", "port=COM5 br=115200",
+                "-w", "${workspaceFolder}/build/01GPIO.hex",
+                "-v", "-s"
+            ],
+            "console": "integratedTerminal",
+            "internalConsoleOptions": "neverOpen"
+        }
+    ]
+}
